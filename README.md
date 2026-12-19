@@ -1,1 +1,36 @@
-# geeeeeeeeeeeeeeeeeeeeeeee
+# Forgeplay
+
+A free, browser-based creative playground for procedural 3D props and Roblox starter-game scripts. It is designed to require no account, API key, paid generation credits, or desktop install to try. Model geometry is generated locally with Three.js; GLB export is performed locally in the browser. Roblox game recipes produce editable Luau source to copy into Roblox Studio.
+
+## Run it
+
+```sh
+npm install
+npm run dev
+```
+
+Open the local Vite address. Use **3D Studio** to describe a prop (or choose a prompt chip), change its style, orbit the live preview, and export a binary GLB. Use **Game builder** to select a starter recipe, customize the game name and world color, and copy its Luau script.
+
+## What it does (and does not do)
+
+- Produces original, procedural toy-scale meshes from a small set of prompt categories (houses, mushrooms, swords, robots, trees, creatures, rocks, and a fallback character). This is deterministic geometry, not a hosted text-to-3D neural model.
+- Exports GLB meshes in-browser with Three.js' GLTF exporter. Export a generated model first.
+- Creates starter Luau scripts for a rainbow obby, coin collector, or island survival game. Scripts are starting points; open and test them in Roblox Studio before publishing.
+- Makes no claim to automatically publish to Roblox. Roblox Studio and a Roblox account are needed for testing and publishing. The Roblox platform's current requirements and policies apply.
+- Uses browser storage only for the current UI state; there is no account or cloud-save system yet. Reloading clears the current model.
+
+## Research notes
+
+Existing browser-first 3D products commonly combine a text/image prompt, an interactive 3D preview, iteration, and export (often GLB). More capable text-to-3D services generally rely on remote inference and may meter generation with credits; “free” does not necessarily mean unlimited. Roblox-oriented creator workflows commonly produce an asset or a code/script and require import/testing in Roblox Studio rather than publishing directly from a third-party webpage.
+
+Forgeplay uses the same approachable browser workflow but keeps the prototype truly free by using procedural geometry and open-source Three.js instead of a paid inference API. This avoids accounts, API secrets, and per-generation costs, at the trade-off of much narrower prompt understanding and simpler models. Roblox game scripts are generated as templates, not complete AI-authored game projects.
+
+Research consulted for the product approach:
+
+- Rosebud AI, 3D model creation and engine workflow: https://rosebud.ai/3d-models
+- Three.js documentation: https://threejs.org/docs/
+- Roblox Creator Hub: https://create.roblox.com/docs
+
+## Development
+
+`npm run build` runs the production build. The app is a Vite + vanilla JavaScript project; Three.js is the only runtime dependency.
