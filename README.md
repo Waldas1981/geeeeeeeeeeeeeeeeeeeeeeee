@@ -14,7 +14,9 @@ Open the local Vite address. Use **3D Studio** to describe a prop (or choose a p
 ## What it does (and does not do)
 
 - Produces original, procedural toy-scale meshes from a small set of prompt categories (houses, mushrooms, swords, robots, trees, creatures, rocks, and a fallback character). This is deterministic geometry, not a hosted text-to-3D neural model.
-- Exports GLB meshes in-browser with Three.js' GLTF exporter. Export a generated model first.
+- Exports binary GLB files in-browser with Three.js' GLTF exporter. The export includes a simple looping transform animation and opens in Blender as well as common glTF tools. Preview controls provide idle motion, spin, and spark-like particle effects.
+- Includes a more detailed procedural dragon/dinosaur/wyvern example with a segmented tail, horns, belly plates, wings, eyes, and an animated wing-flap preview. Other categories remain procedural stylized meshes, not sculpted or photogrammetric assets.
+- The project does not embed or run Blender. Blender is a separate 3D application; the exported GLB is the interchange format for opening and further editing it there.
 - Creates starter Luau scripts for a rainbow obby, coin collector, or island survival game. Scripts are starting points; open and test them in Roblox Studio before publishing.
 - Makes no claim to automatically publish to Roblox. Roblox Studio and a Roblox account are needed for testing and publishing. The Roblox platform's current requirements and policies apply.
 - Uses browser storage only for the current UI state; there is no account or cloud-save system yet. Reloading clears the current model.
