@@ -1,6 +1,8 @@
 # Forgeplay
 
-A free, browser-based creative playground for procedural 3D props and Roblox starter-game scripts. It is designed to require no account, API key, paid generation credits, or desktop install to try. Model geometry is generated locally with Three.js; GLB export is performed locally in the browser. Roblox game recipes produce editable Luau source to copy into Roblox Studio.
+A free, browser-based creative playground for Forgeplay's original prompt-driven procedural 3D scene generator and Roblox starter-game scripts. It requires no account, API key, paid generation credits, or desktop install to try. Geometry is assembled locally with Three.js; GLB export is performed locally in the browser. Roblox game recipes produce editable Luau source to copy into Roblox Studio.
+
+The prompt planner in `src/forgebrain.js` is original, deterministic code: it parses known subject families, colors, materials, and visual modifiers into a scene plan. It is not a trained neural network or a full natural-language AI model. Training a genuinely general text-to-3D foundation model from scratch requires large curated 3D datasets and substantial GPU compute that this static free project does not have.
 
 ## Run it
 
